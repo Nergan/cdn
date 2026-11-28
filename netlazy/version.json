@@ -1,7 +1,7 @@
 {
-  "version": "0.0.110",
-  "versionCode": 110,
-  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.110.apk",
-  "release_notes": "Patch the web and Android dependency advisories.\n\nVite 8.2.6, Vitest 4.1.12, Wrangler 4.161.0, Capacitor 6.2.3, and the current Vue and Axios releases close the issues npm audit reported.",
-  "sha256": "aae86eb2581cc2c562f846812262786238cf1ebe19a053a081fcd5ae9dbb7fba"
+  "version": "0.0.111",
+  "versionCode": 111,
+  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.111.apk",
+  "release_notes": "Ship guest feed, mikchan hub, toadcode and PDF image fixes, and proxy Vercel at the Space.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
+  "sha256": "0951ea6e197e53ccdf6046e79404fbcbbfb5525310ce3376e4b15f23238c8bbd"
 }
