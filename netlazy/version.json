@@ -1,7 +1,7 @@
 {
-  "version": "0.0.111",
-  "versionCode": 111,
-  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.111.apk",
-  "release_notes": "Ship guest feed, mikchan hub, toadcode and PDF image fixes, and proxy Vercel at the Space.\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
-  "sha256": "0951ea6e197e53ccdf6046e79404fbcbbfb5525310ce3376e4b15f23238c8bbd"
+  "version": "0.0.112",
+  "versionCode": 112,
+  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.112.apk",
+  "release_notes": "Hide exchange contacts until acceptance and stop treating every device as banned.\n\nMod cards link to Nexus, or stay disabled when that page does not exist. The Android signing key is no longer in the tree.",
+  "sha256": "3d424e02044ed6ea7ab7e9676201e5b2d23c3d06b42fdd2875f6dbb9a3ce9c63"
 }
