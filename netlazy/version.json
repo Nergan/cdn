@@ -1,7 +1,7 @@
 {
-  "version": "0.0.113",
-  "versionCode": 113,
-  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.113.apk",
-  "release_notes": "Sync the AGENTS.md copy from the profile tree.\n\nThe instruction source now lives under the Nergan profile.",
-  "sha256": "a266a906ad14fc02294efc215db903151a2811a0df79740f08849796f2e075ba"
+  "version": "0.0.114",
+  "versionCode": 114,
+  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.114.apk",
+  "release_notes": "Sync the AGENTS.md copy from the profile tree.\n\nThe instruction source now lives in the private profile.",
+  "sha256": "cd0d3b29eb27caceec0cd7ae7f8f66d68bdf4d1e1b24f426b9cb5c21797eaa62"
 }
