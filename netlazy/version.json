@@ -1,7 +1,7 @@
 {
-  "version": "0.0.114",
-  "versionCode": 114,
-  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.114.apk",
-  "release_notes": "Sync the AGENTS.md copy from the profile tree.\n\nThe instruction source now lives in the private profile.",
-  "sha256": "cd0d3b29eb27caceec0cd7ae7f8f66d68bdf4d1e1b24f426b9cb5c21797eaa62"
+  "version": "0.0.115",
+  "versionCode": 115,
+  "url": "https://cdn.jsdelivr.net/gh/Nergan/cdn@main/netlazy/apk/netlazy-0.0.115.apk",
+  "release_notes": "Let guests log in with the saved key and keep Vercel API paths intact.\n\nCo-authored-by: Grok Build <cursoragent@cursor.com>",
+  "sha256": "8fc8c52936f4028f69def02d945de67fff468ae98f5be2dbb28997f79da24a02"
 }
